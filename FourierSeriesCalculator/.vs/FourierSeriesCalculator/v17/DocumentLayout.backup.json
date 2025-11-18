@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A633B6A-F380-45F8-B589-BB221DA41C6B}|..\\FourierSeriesApp\\FourierSeriesApp.csproj|e:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\fourierseriesapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A633B6A-F380-45F8-B589-BB221DA41C6B}|..\\FourierSeriesApp\\FourierSeriesApp.csproj|e:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\fourierseriesapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{950B74D9-E452-41CA-9EBA-54DDCB3AC474}|..\\FourierSeriesCalculatorTests.cs\\FourierSeriesCalculatorTests.csproj|e:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\fourierseriescalculatortests.cs\\fourierseriescalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFE19C72-F516-4FA9-95E8-49010A1108A7}|FourierSeriesCalculator.csproj|e:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\fourierseriescalculator\\fourierseriescalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFE19C72-F516-4FA9-95E8-49010A1108A7}|FourierSeriesCalculator.csproj|solutionrelative:fourierseriescalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{950B74D9-E452-41CA-9EBA-54DDCB3AC474}|..\\FourierSeriesCalculatorTests.cs\\FourierSeriesCalculatorTests.csproj|e:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\fourierseriescalculatortests.cs\\fourierseriescalculatortests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\FourierSeriesApp\\MainWindow.xaml",
+              "ToolTip": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesApp\\MainWindow.xaml",
+              "RelativeToolTip": "..\\FourierSeriesApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-18T11:10:45.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FourierSeriesCalculatorTests.cs",
+              "DocumentMoniker": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesCalculatorTests.cs\\FourierSeriesCalculatorTests.cs",
+              "RelativeDocumentMoniker": "..\\FourierSeriesCalculatorTests.cs\\FourierSeriesCalculatorTests.cs",
+              "ToolTip": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesCalculatorTests.cs\\FourierSeriesCalculatorTests.cs",
+              "RelativeToolTip": "..\\FourierSeriesCalculatorTests.cs\\FourierSeriesCalculatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:04:13.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FourierSeriesCalculator.cs",
+              "DocumentMoniker": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesCalculator\\FourierSeriesCalculator.cs",
+              "RelativeDocumentMoniker": "FourierSeriesCalculator.cs",
+              "ToolTip": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesCalculator\\FourierSeriesCalculator.cs",
+              "RelativeToolTip": "FourierSeriesCalculator.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:02:46.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\FourierSeriesApp\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\FourierSeriesApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:10:44.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FourierSeriesCalculatorTests",
+              "DocumentMoniker": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesCalculatorTests.cs\\FourierSeriesCalculatorTests.csproj",
+              "RelativeDocumentMoniker": "..\\FourierSeriesCalculatorTests.cs\\FourierSeriesCalculatorTests.csproj",
+              "ToolTip": "E:\\3 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\\.net\\lab8\\FourierSeriesCalculatorTests.cs\\FourierSeriesCalculatorTests.csproj",
+              "RelativeToolTip": "..\\FourierSeriesCalculatorTests.cs\\FourierSeriesCalculatorTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T11:09:41.652Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

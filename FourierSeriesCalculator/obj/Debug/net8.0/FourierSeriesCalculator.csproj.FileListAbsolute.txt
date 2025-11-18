@@ -1,0 +1,11 @@
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\bin\Debug\net8.0\FourierSeriesCalculator.deps.json
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\bin\Debug\net8.0\FourierSeriesCalculator.dll
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\bin\Debug\net8.0\FourierSeriesCalculator.pdb
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\obj\Debug\net8.0\FourierSeriesCalculator.GeneratedMSBuildEditorConfig.editorconfig
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\obj\Debug\net8.0\FourierSeriesCalculator.AssemblyInfoInputs.cache
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\obj\Debug\net8.0\FourierSeriesCalculator.AssemblyInfo.cs
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\obj\Debug\net8.0\FourierSeriesCalculator.csproj.CoreCompileInputs.cache
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\obj\Debug\net8.0\FourierSeriesCalculator.dll
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\obj\Debug\net8.0\refint\FourierSeriesCalculator.dll
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\obj\Debug\net8.0\FourierSeriesCalculator.pdb
+E:\3 курс\1 сем\.net\lab8\FourierSeriesCalculator\obj\Debug\net8.0\ref\FourierSeriesCalculator.dll
